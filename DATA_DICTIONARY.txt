@@ -1,0 +1,24 @@
+DATA DICTIONARY
+===============
+
+All monetary columns use generic currency units (not tied to EGP, USD, or another currency).
+
+Input features:
+monthly_sales: current-month sales total.
+marketing_spend: current-month marketing expenditure.
+operating_expenses: current-month operating expenses excluding marketing.
+units_sold: units sold during the current month.
+average_price: average selling price per unit.
+inventory_value: estimated monetary value of inventory.
+cash_balance: available cash balance.
+customer_count: number of customers in the current month.
+returns_rate_pct: returned sales/orders as a percentage.
+sales_growth_pct: current sales growth percentage (may be negative).
+season_factor: simulated seasonal multiplier.
+
+Prediction targets:
+next_month_sales: simulated next-month sales.
+next_month_profit: simulated next-month profit.
+
+Dataset note:
+800 generated synthetic rows. The values are simulated and are not real business records.
